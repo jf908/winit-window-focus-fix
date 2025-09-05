@@ -1,0 +1,15 @@
+[package]
+name = "winit-window-focus-fix"
+description = "Windows-only library to SetFocus of a window"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+raw-window-handle = { version = "0.6" }
+# Try to keep in sync with winit
+windows-sys = { version = "0.52.0", features = [
+  "Win32_Foundation",
+  "Win32_UI_Input_KeyboardAndMouse",
+  "Win32_UI_WindowsAndMessaging",
+] }
